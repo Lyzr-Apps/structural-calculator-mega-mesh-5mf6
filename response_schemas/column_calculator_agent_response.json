@@ -1,0 +1,98 @@
+{
+  "agent_name": "Column Calculator Agent",
+  "agent_id": "69995925938bc0103dbe0be6",
+  "description": "Computes column cross-section, longitudinal and lateral reinforcement, slenderness checks, and interaction diagram verification based on axial load, moments, unsupported length, and selected code.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "summary": {
+        "columnWidth": "string",
+        "columnDepth": "string",
+        "longitudinalBars": "string",
+        "lateralTies": "string",
+        "slendernessRatio": "string",
+        "classification": "string",
+        "capacityUtilization": "string",
+        "codeUsed": "string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "string",
+          "stepNumber": "number",
+          "formulas": "string",
+          "substitution": "string",
+          "result": "string",
+          "codeClause": "string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "string",
+          "status": "string",
+          "utilizationRatio": "string",
+          "remarks": "string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "barType": "string",
+          "barDiameter": "string",
+          "numberOfBars": "string",
+          "spacing": "string",
+          "totalArea": "string",
+          "location": "string"
+        }
+      ],
+      "designNotes": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "summary": {
+        "columnWidth": "sample string",
+        "columnDepth": "sample string",
+        "longitudinalBars": "sample string",
+        "lateralTies": "sample string",
+        "slendernessRatio": "sample string",
+        "classification": "sample string",
+        "capacityUtilization": "sample string",
+        "codeUsed": "sample string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "sample string",
+          "stepNumber": 0,
+          "formulas": "sample string",
+          "substitution": "sample string",
+          "result": "sample string",
+          "codeClause": "sample string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "sample string",
+          "status": "sample string",
+          "utilizationRatio": "sample string",
+          "remarks": "sample string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "barType": "sample string",
+          "barDiameter": "sample string",
+          "numberOfBars": "sample string",
+          "spacing": "sample string",
+          "totalArea": "sample string",
+          "location": "sample string"
+        }
+      ],
+      "designNotes": [
+        "sample string"
+      ]
+    }
+  }
+}

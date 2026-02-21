@@ -1,0 +1,98 @@
+{
+  "agent_name": "Beam Calculator Agent",
+  "agent_id": "69995925711ecaca449d0642",
+  "description": "Computes beam cross-section dimensions, flexural reinforcement, shear reinforcement, deflection checks, and moment/shear diagrams based on input span, loading, support conditions, and selected code.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "summary": {
+        "beamWidth": "string",
+        "beamDepth": "string",
+        "effectiveDepth": "string",
+        "tensionSteel": "string",
+        "compressionSteel": "string",
+        "shearStirrups": "string",
+        "maxDeflection": "string",
+        "codeUsed": "string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "string",
+          "stepNumber": "number",
+          "formulas": "string",
+          "substitution": "string",
+          "result": "string",
+          "codeClause": "string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "string",
+          "status": "string",
+          "utilizationRatio": "string",
+          "remarks": "string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "location": "string",
+          "barType": "string",
+          "barDiameter": "string",
+          "numberOfBars": "string",
+          "spacing": "string",
+          "totalArea": "string"
+        }
+      ],
+      "designNotes": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "summary": {
+        "beamWidth": "sample string",
+        "beamDepth": "sample string",
+        "effectiveDepth": "sample string",
+        "tensionSteel": "sample string",
+        "compressionSteel": "sample string",
+        "shearStirrups": "sample string",
+        "maxDeflection": "sample string",
+        "codeUsed": "sample string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "sample string",
+          "stepNumber": 0,
+          "formulas": "sample string",
+          "substitution": "sample string",
+          "result": "sample string",
+          "codeClause": "sample string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "sample string",
+          "status": "sample string",
+          "utilizationRatio": "sample string",
+          "remarks": "sample string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "location": "sample string",
+          "barType": "sample string",
+          "barDiameter": "sample string",
+          "numberOfBars": "sample string",
+          "spacing": "sample string",
+          "totalArea": "sample string"
+        }
+      ],
+      "designNotes": [
+        "sample string"
+      ]
+    }
+  }
+}

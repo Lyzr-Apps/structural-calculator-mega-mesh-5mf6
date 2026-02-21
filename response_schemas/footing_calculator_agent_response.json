@@ -1,0 +1,96 @@
+{
+  "agent_name": "Footing Calculator Agent",
+  "agent_id": "69995924ceed43b6522c4541",
+  "description": "Computes isolated and combined footing dimensions, soil pressure checks, reinforcement requirements, and one-way/two-way shear checks based on input axial loads, moments, soil bearing capacity, and selected building code.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "summary": {
+        "footingLength": "string",
+        "footingWidth": "string",
+        "footingDepth": "string",
+        "reinforcementMain": "string",
+        "reinforcementSpacing": "string",
+        "concreteGrade": "string",
+        "steelGrade": "string",
+        "codeUsed": "string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "string",
+          "stepNumber": "number",
+          "formulas": "string",
+          "substitution": "string",
+          "result": "string",
+          "codeClause": "string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "string",
+          "status": "string",
+          "utilizationRatio": "string",
+          "remarks": "string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "direction": "string",
+          "barDiameter": "string",
+          "spacing": "string",
+          "numberOfBars": "string",
+          "totalArea": "string"
+        }
+      ],
+      "designNotes": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "summary": {
+        "footingLength": "sample string",
+        "footingWidth": "sample string",
+        "footingDepth": "sample string",
+        "reinforcementMain": "sample string",
+        "reinforcementSpacing": "sample string",
+        "concreteGrade": "sample string",
+        "steelGrade": "sample string",
+        "codeUsed": "sample string"
+      },
+      "calculationSteps": [
+        {
+          "stepTitle": "sample string",
+          "stepNumber": 0,
+          "formulas": "sample string",
+          "substitution": "sample string",
+          "result": "sample string",
+          "codeClause": "sample string"
+        }
+      ],
+      "complianceChecks": [
+        {
+          "checkName": "sample string",
+          "status": "sample string",
+          "utilizationRatio": "sample string",
+          "remarks": "sample string"
+        }
+      ],
+      "reinforcementSchedule": [
+        {
+          "direction": "sample string",
+          "barDiameter": "sample string",
+          "spacing": "sample string",
+          "numberOfBars": "sample string",
+          "totalArea": "sample string"
+        }
+      ],
+      "designNotes": [
+        "sample string"
+      ]
+    }
+  }
+}

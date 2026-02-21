@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "agents": {
+    "footing_agent": {
+      "agent_id": "69995924ceed43b6522c4541",
+      "name": "Footing Calculator Agent",
+      "node_id": "footing_agent",
+      "type": "json",
+      "image_output": false,
+      "voice": false,
+      "file_output": false
+    },
+    "beam_agent": {
+      "agent_id": "69995925711ecaca449d0642",
+      "name": "Beam Calculator Agent",
+      "node_id": "beam_agent",
+      "type": "json",
+      "image_output": false,
+      "voice": false,
+      "file_output": false
+    },
+    "column_agent": {
+      "agent_id": "69995925938bc0103dbe0be6",
+      "name": "Column Calculator Agent",
+      "node_id": "column_agent",
+      "type": "json",
+      "image_output": false,
+      "voice": false,
+      "file_output": false
+    },
+    "sketch_agent": {
+      "agent_id": "69995925cfb4f05aa49ea8c6",
+      "name": "Design Sketch Agent",
+      "node_id": "sketch_agent",
+      "type": "json",
+      "image_output": true,
+      "image_output_config": {"model": "dall-e-3", "credential_id": "lyzr_openai"},
+      "voice": false,
+      "file_output": false,
+      "has_module_outputs": true
+    }
+  },
+  "agent_ids": [
+    "69995924ceed43b6522c4541",
+    "69995925711ecaca449d0642",
+    "69995925938bc0103dbe0be6",
+    "69995925cfb4f05aa49ea8c6"
+  ]
+}

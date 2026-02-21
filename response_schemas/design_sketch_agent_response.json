@@ -1,0 +1,44 @@
+{
+  "agent_name": "Design Sketch Agent",
+  "agent_id": "69995925cfb4f05aa49ea8c6",
+  "description": "Generates annotated structural engineering sketches showing computed element dimensions, reinforcement layout, and key annotations based on calculation results.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "sketchDescription": "string",
+      "elementType": "string",
+      "keyAnnotations": [
+        "string"
+      ],
+      "dimensions": {
+        "primary": "string",
+        "secondary": "string",
+        "depth": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "sketchDescription": "sample string",
+      "elementType": "sample string",
+      "keyAnnotations": [
+        "sample string"
+      ],
+      "dimensions": {
+        "primary": "sample string",
+        "secondary": "sample string",
+        "depth": "sample string"
+      }
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
